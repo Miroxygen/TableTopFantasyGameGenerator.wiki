@@ -22,7 +22,7 @@
 
 3b. No new random monster is created.
 
-### UC3 Randmozie a fantasy map.
+### UC3 Randomize a fantasy map.
 
 **Main scenario**
 1. Create a new instance of the class "FantasyMap"
