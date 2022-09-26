@@ -149,9 +149,27 @@ Output.
 
 ![Skärmbild 2022-09-26 140853](https://user-images.githubusercontent.com/89847326/192272540-b1c6aa66-4169-421c-8317-cf57bed4ce72.png)
 
+## UC5 Make sure the map is random
 
+Input.
+
+* Do UC4 Testcase 3.0.
+* Do UC4 Testcase 3.0 again.
+* Look at both maps and see that they're different.
+
+Output.
+
+* First one map.
+
+![Skärmbild 2022-09-26 140853](https://user-images.githubusercontent.com/89847326/192318585-11da8139-447c-4626-bfd3-bd85e2459f89.png)
+
+
+* A second map that is different from the first map.
+
+![Skärmbild 2022-09-26 172945](https://user-images.githubusercontent.com/89847326/192318606-c462af29-d7d5-4ce1-a224-9b2409363e42.png)
 
 # Automatic tests
+
 
 Automatic tests can be found in the "test" branch. 
 ![Skärmbild 2022-09-26 154923](https://user-images.githubusercontent.com/89847326/192293850-9cade9d6-efea-4ea4-8cb3-d9dee9c6c15f.png)
