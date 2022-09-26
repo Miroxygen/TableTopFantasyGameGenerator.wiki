@@ -107,8 +107,12 @@ new HTML element in the parameter.
 Output.
 
 * You should see a new circle on your document.
+![Skärmbild 2022-09-26 135541](https://user-images.githubusercontent.com/89847326/192271036-9370ee4a-5f9d-4bc0-8662-0a7c2352afee.png)
 
 * You should see the card. 
+![Skärmbild 2022-09-26 140201](https://user-images.githubusercontent.com/89847326/192271293-321f6ea8-6d8b-428a-933e-c134e20bfdad.png)
+
+
 
 **Testcase 2.0 Create a monster component**
 Input.
@@ -123,6 +127,9 @@ Output.
 
 * You should see the card. 
 
+![Skärmbild 2022-09-26 140302](https://user-images.githubusercontent.com/89847326/192271527-e36c3209-4735-423d-ac43-cd8c7fde4ed7.png)
+
+
 **Testcase 3.0 Create a map**
 
 Input.
@@ -135,7 +142,13 @@ Output.
 
 * You should see a button and a blue rectangle.
 
+
+![Skärmbild 2022-09-26 140353](https://user-images.githubusercontent.com/89847326/192272428-5d2953a8-c384-4e4f-a399-a89971a88cc7.png)
+
 * You should see a map on the blue rectangle. 
+
+![Skärmbild 2022-09-26 140853](https://user-images.githubusercontent.com/89847326/192272540-b1c6aa66-4169-421c-8317-cf57bed4ce72.png)
+
 
 
 # Automatic tests
