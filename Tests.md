@@ -62,7 +62,7 @@ Output.
 * New monster : { Type: "Humanoid", Subtype: "Blood witch", Traits: "Strength 7, Charisma 8, Dexterity 7, Intelligence 8,\n        Wisdom 3, Constituion  6", NormalAttack: "Swordslash", LegendaryAttack: "Serrating staff" } Yours will proabably be different, but the bjects structure should be the same.
 
 
-~~ ## UC3 Randomize a fantasy map.
+~~## UC3 Randomize a fantasy map.
 
 **Main scenario**
 1. Create a new instance of the class "FantasyMap"
@@ -71,7 +71,7 @@ Output.
 
 **Alternative scenarios**
 
-3b. No new random map is created. ~~
+3b. No new random map is created.~~
 The map did not become anything else but an HTML class, so I will cover it in UC4 instead.
 
 ## ### UC4 Create an HTML component from the randomized generator-classes.
