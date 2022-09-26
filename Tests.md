@@ -74,7 +74,9 @@ Output.
 ~~3b. No new random map is created.~~
 The map did not become anything else but an HTML class, so I will cover it in UC4 instead.
 
-## ### UC4 Create an HTML component from the randomized generator-classes.
+## UC4 Create an HTML component from the randomized generator-classes.
+
+### Input
 
 **Main scenario**
 
@@ -86,6 +88,55 @@ wish to attach the HTML fantasycomponent).
 **Alternative scenarios**
 
 3b. No HTML component is attached to the HTML element.
+
+### Scenario
+
+Prequal to all testcases here is that you have the FantasyContentGenerator imported
+and have created a new instance of the class, and in your HTML documet create a **_new_** 
+element where you wish to attach the fantasy component.
+
+
+**Testcase 1.0 Create a character component**
+
+Input.
+
+* Use the function connectCharacterCard from the FantasyContentGenerator, add your
+new HTML element in the parameter.
+* Click on the circle.
+
+Output.
+
+* You should see a new circle on your document.
+
+* You should see the card. 
+
+**Testcase 2.0 Create a monster component**
+Input.
+
+* Use the function connectMonsterCard from the FantasyContentGenerator, add your
+new HTML element in the parameter.
+* Click on the circle.
+
+Output.
+
+* You should see a new circle on your document.
+
+* You should see the card. 
+
+**Testcase 3.0 Create a map**
+
+Input.
+
+* Use the function connectMap from the FantasyContentGenerator, add your
+new HTML element in the parameter.
+* Click on the button "Randomize map".
+
+Output.
+
+* You should see a button and a blue rectangle.
+
+* You should see a map on the blue rectangle. 
+
 
 # Automatic tests
 
