@@ -154,3 +154,14 @@ Output.
 # Automatic tests
 
 Automatic tests can be found in the "test" branch. 
+![Skärmbild 2022-09-26 154923](https://user-images.githubusercontent.com/89847326/192293850-9cade9d6-efea-4ea4-8cb3-d9dee9c6c15f.png)
+Test of one individual random function.
+![Skärmbild 2022-09-26 155003](https://user-images.githubusercontent.com/89847326/192293856-42f9a919-78a0-418f-bd77-ecd84414410a.png)
+Test of another individual function.
+
+![Skärmbild 2022-09-26 155022](https://user-images.githubusercontent.com/89847326/192293866-eab0ae3e-19e3-4169-9411-eaef9bb8b6af.png)
+The "big" tests connected to requirements.
+
+ 
+![Skärmbild 2022-09-26 155412](https://user-images.githubusercontent.com/89847326/192294827-05865bfd-b935-49f1-b9da-1e44801127f0.png)
+Tests passed.
