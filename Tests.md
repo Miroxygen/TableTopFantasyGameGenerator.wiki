@@ -182,10 +182,12 @@ The "big" tests connected to requirements.
 
  
 ![Skärmbild 2022-09-26 155412](https://user-images.githubusercontent.com/89847326/192294827-05865bfd-b935-49f1-b9da-1e44801127f0.png)
+
 Tests passed.
 
 
-![Skärmbild 2022-10-18 100441](https://user-images.githubusercontent.com/89847326/196372752-54980149-bd5e-4647-bc18-42e256ea0f09.png)
+![Skärmbild 2022-10-18 100441](https://user-images.githubusercontent.com/89847326/196373087-a338684c-8e61-45b2-bb7c-0292b8a13321.png)
+
 
 Test passed again 18/10 -22
 
